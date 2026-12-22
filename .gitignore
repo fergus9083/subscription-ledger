@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# 只忽略仓库根目录临时产生的 state/，examples/state/ 里的示例状态文件要留着
+/state/
+*.tmp
+*.log
+.DS_Store

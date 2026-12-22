@@ -1,0 +1,43 @@
+{
+  "entries": [
+    {
+      "name": "示例图床",
+      "due_date": "2026-12-25",
+      "cycle": "monthly",
+      "tags": ["图片"]
+    },
+    {
+      "name": "日期写错的条目",
+      "due_date": "2026/12/25",
+      "cycle": "monthly"
+    },
+    {
+      "due_date": "2026-12-28",
+      "cycle": "yearly"
+    },
+    {
+      "name": "周期拼错的条目",
+      "due_date": "2026-12-29",
+      "cycle": "daily"
+    },
+    {
+      "name": "示例云盘",
+      "due_date": "2027-01-05",
+      "cycle": "yearly",
+      "note": "家庭共用",
+      "tags": ["存储", "家庭"]
+    },
+    {
+      "name": "示例云盘",
+      "due_date": "2027-01-05",
+      "cycle": "yearly"
+    },
+    {
+      "name": "示例域名",
+      "due_date": "2026-12-22",
+      "cycle": "YEARLY",
+      "note": "周期大小写不敏感"
+    },
+    "这不是一条对象"
+  ]
+}

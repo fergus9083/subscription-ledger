@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "name": "示例笔记",
+      "due_date": "2026-12-15",
+      "cycle": "monthly",
+      "note": "旧记录，还没处理",
+      "tags": ["个人", "工具"]
+    },
+    {
+      "name": "示例域名",
+      "due_date": "2026-12-22",
+      "cycle": "yearly",
+      "note": "今天到期",
+      "tags": ["域名"]
+    },
+    {
+      "name": "示例图床",
+      "due_date": "2026-12-25",
+      "cycle": "monthly",
+      "note": "",
+      "tags": ["图片"]
+    },
+    {
+      "name": "示例云盘",
+      "due_date": "2027-01-05",
+      "cycle": "yearly",
+      "note": "家庭共用",
+      "tags": ["存储", "家庭"]
+    },
+    {
+      "name": "示例代码托管",
+      "due_date": "2027-01-21",
+      "cycle": "monthly",
+      "note": "窗口边界",
+      "tags": ["开发"]
+    },
+    {
+      "name": "示例邮件服务",
+      "due_date": "2027-03-01",
+      "cycle": "yearly",
+      "note": "还早",
+      "tags": ["沟通"]
+    },
+    {
+      "name": "示例日历",
+      "due_date": "2027-02-10",
+      "cycle": "once",
+      "note": "",
+      "tags": []
+    }
+  ]
+}
